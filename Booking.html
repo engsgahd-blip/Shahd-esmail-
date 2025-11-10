@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WE School</title>
+  <style>
+    body {
+      background-color: #000;
+      color: white;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background-color: #000;
+    }
+
+    header .logo {
+      color: white;
+      font-size: 18px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+      font-size: 15px;
+    }
+
+    .form-section {
+      background-color: #0a0a0a;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 20px;
+      border-radius: 6px;
+      box-shadow: 0 0 5px #0f0f0f;
+    }
+
+    .form-section h2 {
+      color: #2b8cff;
+      margin-bottom: 20px;
+    }
+
+    .form {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 15px;
+    }
+
+    .form label {
+      width: 45%;
+      display: block;
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+
+    .form input,
+    .form select {
+      width: 45%;
+      padding: 6px;
+      border: 1px solid #444;
+      border-radius: 3px;
+      background: #111;
+      color: white;
+    }
+
+    .options, .gender, .file-section, .notes {
+      margin-bottom: 15px;
+    }
+
+    .options label, .gender label {
+      margin-right: 15px;
+    }
+
+    textarea {
+      width: 100%;
+      height: 60px;
+      background: #111;
+      color: white;
+      border: 1px solid #444;
+      border-radius: 3px;
+      padding: 6px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 10px;
+    }
+
+    .button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 3px;
+      cursor: pointer;
+    }
+
+    .cancel {
+      background-color: #222;
+      color: white;
+      border: 1px solid #444;
+      padding: 8px 12px;
+      border-radius: 3px;
+      cursor: pointer;
+    }
+    
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      color: #aaa;
+      font-size: 13px;
+      margin-right:500px ;
+    
+  </style>
+</head>
+<body>
+  <header>
+    <h2 class="logo">WE School</h2>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Blog</a>
+    </nav>
+  </header>
+
+  <section class="form-section">
+    <h2>Booking Form</h2>
+    <form>
+      <div class="form">
+        <label for="full name">Full name</label>
+        <input id="full name" type="text">
+
+        <label for="email">Email</label>
+        <input id="email" type="email">
+      </div>
+
+      <div class="form">
+        <label for="">Phone</label>
+        <input type="text">
+
+        <label>Number of attendees</label>
+        <input type="number">
+      </div>
+
+      <div class="form">
+        <label for="Preferred date">Preferred date</label>
+        <input id="Preferred date" type="date">
+
+        <label>Course</label>
+        <select>
+          <option>HTML & CSS</option>
+          <option>JavaScript</option>
+          <option>Python</option>
+        </select>
+      </div>
+
+      <div class="options">
+        <label><input type="checkbox"> Course materials</label>
+        <label><input type="checkbox"> Certificate</label>
+      </div>
+
+      <div class="gender">
+        <label><input type="radio" name="gender"> Male</label>
+        <label><input type="radio" name="gender"> Female</label>
+      </div>
+
+      <div class="file-section">
+        <label for="file">Attachment</label>
+        <input id="file" type="file">
+      </div>
+
+      <div class="notes">
+        <label for="Notes">Notes</label>
+        <textarea id="Notes" placeholder="Any additional info..."></textarea>
+      </div>
+
+      <div class="buttons">
+        <button type="submit" class="button">Submit Booking</button>
+        <button type="reset" class="cancel">Cancel</button>
+      </div>
+    </form>
+  </section>
+
+  <footer>
+    <p>© WE School</p>
+  </footer>
+</body>
+</html>
